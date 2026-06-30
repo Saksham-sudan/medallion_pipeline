@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: main
+    tables:
+      - name: bronze_raw_api_data
+        description: "Raw JSON payloads ingested directly from the Open-Meteo REST API."

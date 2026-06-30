@@ -1,0 +1,11 @@
+# Environments
+venv/
+__pycache__/
+
+# Database Files
+*.db
+*.db.wal
+
+# OS generated files
+.DS_Store
+Thumbs.db
